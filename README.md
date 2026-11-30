@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <b>简体中文</b> · <a href="./README_EN.md">English</a> · <a href="./TOOLS.md">138+ 全量工具目录</a> · <a href="https://tools.dormouse.top/llms.txt">llms.txt (AI 索引)</a>
+</p>
+
+<p align="center">
   <a href="https://tools.dormouse.top"><img src="https://img.shields.io/badge/在线使用-tools.dormouse.top-0ea5e9?style=for-the-badge" alt="在线使用" /></a>
   <a href="https://tools.dormouse.top/category/code"><img src="https://img.shields.io/badge/工具数量-138%2B-6366f1?style=for-the-badge" alt="138+工具" /></a>
   <img src="https://img.shields.io/badge/隐私安全-100%25%20本地运行-10b981?style=for-the-badge" alt="纯本地运行" />
@@ -64,21 +68,25 @@
 ### 3. 🎨 [图像、文档与可视化工具大全](https://tools.dormouse.top/category/media)
 - [手绘白板 / 无限画布（RoughJS + 锚点连线 + PNG/SVG 导出）](https://tools.dormouse.top/tool/whiteboard)
 - [在线思维导图（XMind 快捷键 + Markdown 双向大纲）](https://tools.dormouse.top/tool/naotu)
-- [本地 PDF 工具箱（合并 / 拆分 / 转图片 / 扫描件效果）](https://tools.dormouse.top/tool/pdf-tools)
+- [本地 PDF 工具箱（合并 / 拆分 / 转图片 / 扫描件效果）](https://tools.dormouse.top/tool/pdf-tools) / [本地 PDF 深度压缩 / 解密 / Office 转 PDF / 中文水印](https://tools.dormouse.top/tool/doc-convert)
 - [二维码生成与本地解码](https://tools.dormouse.top/tool/qr-code) / [图片转 Base64](https://tools.dormouse.top/tool/image-base64)
 
 ### 4. ⚡ [效率办公工具大全](https://tools.dormouse.top/category/eff)
 - [文档本地转 Markdown（.docx / .xlsx / .pdf / .html）](https://tools.dormouse.top/tool/doc2md)
-- [Markdown 实时预览](https://tools.dormouse.top/tool/markdown) / [文本对比（LCS）](https://tools.dormouse.top/tool/text-diff) / [Excel 转 JSON](https://tools.dormouse.top/tool/excel2json)
+- [Markdown 实时预览与 HTML 转 MD](https://tools.dormouse.top/tool/html2markdown) / [文本对比（LCS）](https://tools.dormouse.top/tool/text-diff) / [Excel 转 JSON](https://tools.dormouse.top/tool/excel2json)
 
 ### 5. 🧮 [计算与生成工具大全](https://tools.dormouse.top/category/calc)
 - [随机强密码生成与强度检测](https://tools.dormouse.top/tool/password) / [UUID v4/v7 & ULID 生成](https://tools.dormouse.top/tool/uuid)
 - [MD5 / SHA / HMAC 哈希校验](https://tools.dormouse.top/tool/hash) / [全规格 CRC-8/16/24/32/64](https://tools.dormouse.top/tool/crc-base58)
 - [数理统计与图表](https://tools.dormouse.top/tool/stats-calc) / [财务复利 / 个税 / 房贷计算](https://tools.dormouse.top/tool/finance-calc)
 
-### 6. 🔧 [硬件检测与其他实用工具](https://tools.dormouse.top/category/more)
-- [音视频与外设检测（麦克风 / 左右声道 / 摄像头 / 手柄）](https://tools.dormouse.top/tool/av-hw-test)
+### 6. 🔧 [网络拨测、硬件检测与其他实用工具](https://tools.dormouse.top/category/more)
+- [全球多节点 Ping / Traceroute / MTR / 端口拨测（Globalping）](https://tools.dormouse.top/tool/net-probe)
+- [截图级网页像素栅格标尺 & 断点监测](https://tools.dormouse.top/tool/grid-ruler)
+- [音视频与外设检测（麦克风 / 左右声道 / 摄像头 / 手柄）](https://tools.dormouse.top/tool/av-hw-test) / [屏幕坏点与全键无冲键盘检测](https://tools.dormouse.top/tool/hw-tester)
 - [CPU / GPU 浏览器性能压测](https://tools.dormouse.top/tool/perf-bench) / [IPv4 & CIDR 子网计算](https://tools.dormouse.top/tool/cidr)
+
+> 🗺️ 查看全部 **138+ 工具完整清单与直达链接**：[TOOLS.md](./TOOLS.md)
 
 ---
 
