@@ -8,7 +8,7 @@
 
 <p align="center">
   <b>一站式全能纯本地在线工具箱（138+ 免费实用工具）</b><br/>
-  100% 浏览器本地运行 · 零数据上传 · 无广告免登录 · 支持离线 PWA
+  100% 浏览器本地运行 · 零数据上传 · 无广告免登录 · 7 国语言（含 RTL） · 支持离线 PWA
 </p>
 
 <p align="center">
@@ -19,6 +19,7 @@
   <a href="https://tools.dormouse.top"><img src="https://img.shields.io/badge/在线使用-tools.dormouse.top-0ea5e9?style=for-the-badge" alt="在线使用" /></a>
   <a href="https://tools.dormouse.top/category/code"><img src="https://img.shields.io/badge/工具数量-138%2B-6366f1?style=for-the-badge" alt="138+工具" /></a>
   <img src="https://img.shields.io/badge/隐私安全-100%25%20本地运行-10b981?style=for-the-badge" alt="纯本地运行" />
+  <img src="https://img.shields.io/badge/多语言-7%20国语言%20%2B%20RTL-f59e0b?style=for-the-badge" alt="7国语言" />
   <img src="https://img.shields.io/badge/离线支持-PWA-8b5cf6?style=for-the-badge" alt="PWA" />
 </p>
 
@@ -29,8 +30,9 @@
 日常开发、办公与硬件排查时，经常要在十几个广告弹窗满天飞的网站之间切换，更让人担心的是：**接口 JSON、合同 PDF、数据库 `.db`、密钥与日志上传到第三方服务器极不安全**。
 
 **老鬼工具箱**将 138+ 高频实用工具整合在一个清爽的纯静态 PWA 应用中：
-- 🔒 **数据不出本机**：全部解析、压缩、加解密、PDF 与 WASM 运算均在浏览器本地完成；
+- 🔒 **数据不出本机**：全部解析、压缩、加解密、PDF 与 5 大 WASM 引擎运算均在浏览器本地完成；
 - ⚡ **按需懒加载 + 离线可用**：打开即用，安装为桌面 PWA 后断网也能照常工作；
+- 🌍 **7 国语言与智能搜索**：原生支持中文、English、日本語、한국어、Español、Français、العربية（含 RTL 排版），全站 12 处搜索框支持自动补全与热门联想；
 - 🎨 **高度可定制工作台**：内置 9 套主题（含柔光玻璃、液态玻璃）、自定义首页场景分组，以及端到端 AES-256-GCM 加密多设备配置同步。
 
 > 👉 **立即体验**：[https://tools.dormouse.top](https://tools.dormouse.top)
