@@ -7,17 +7,17 @@
 <h1 align="center">Laogui Tools (老鬼工具箱)</h1>
 
 <p align="center">
-  <b>138+ Privacy-First, 100% Local Browser Tools for Developers, Designers & Engineers</b><br/>
-  Zero Data Upload · No Ads · No Login · 7 Languages (with RTL) · Offline PWA · Powered by WebAssembly & Web APIs
+  <b>139+ Privacy-First, 100% Local Browser Tools for Developers, Designers & Engineers</b><br/>
+  Zero Data Upload · No Ads · No Login · 7 Languages (with RTL) · Wide & Focus Modes · Offline PWA · Powered by WebAssembly & Web APIs
 </p>
 
 <p align="center">
-  <a href="./README.md">简体中文</a> · <b>English</b> · <a href="./TOOLS.md">Full Tool Directory (138+)</a> · <a href="https://tools.dormouse.top/llms.txt">llms.txt</a>
+  <a href="./README.md">简体中文</a> · <b>English</b> · <a href="./TOOLS.md">Full Tool Directory (139+)</a> · <a href="https://tools.dormouse.top/llms.txt">llms.txt</a>
 </p>
 
 <p align="center">
   <a href="https://tools.dormouse.top/?lang=en"><img src="https://img.shields.io/badge/Live%20App-tools.dormouse.top-0ea5e9?style=for-the-badge" alt="Live App" /></a>
-  <a href="./TOOLS.md"><img src="https://img.shields.io/badge/Tools-138%2B-6366f1?style=for-the-badge" alt="138+ Tools" /></a>
+  <a href="./TOOLS.md"><img src="https://img.shields.io/badge/Tools-139%2B-6366f1?style=for-the-badge" alt="139+ Tools" /></a>
   <img src="https://img.shields.io/badge/Privacy-100%25%20Local-10b981?style=for-the-badge" alt="100% Local" />
   <img src="https://img.shields.io/badge/i18n-7%20Languages%20%2B%20RTL-f59e0b?style=for-the-badge" alt="7 Languages" />
   <img src="https://img.shields.io/badge/Offline-PWA%20Ready-8b5cf6?style=for-the-badge" alt="PWA Ready" />
@@ -29,10 +29,11 @@
 
 Developers and engineers constantly jump between dozens of ad-heavy websites just to format JSON, inspect a JWT, compress a PDF, or open a SQLite database—risking leaks of sensitive API payloads, contracts, keys, and logs to third-party servers.
 
-**Laogui Tools** packs **138+ everyday utilities** into a single, fast, zero-tracking static PWA:
+**Laogui Tools** packs **139+ everyday utilities** into a single, fast, zero-tracking static PWA:
 
-- 🔒 **100% Client-Side Privacy**: JSON, PDF compression/unlocking, SQLite (WASM), libsodium crypto, Zstd, Biome formatting, Tree-sitter AST, whiteboard, and mind mapping all run locally in your browser.
-- ⚡ **Instant & Offline-First**: Lazy-loaded modules with PWA support—works seamlessly even without an internet connection, with autocomplete & hot suggestions across 12 search inputs.
+- 🔒 **100% Client-Side Privacy**: JSON, PDF compression/unlocking, SQLite (WASM), libsodium crypto, Zstd, Biome formatting, Tree-sitter AST, Clash/sing-box/Xray subscription conversion, whiteboard, and mind mapping all run locally in your browser.
+- ⚡ **Instant & Offline-First**: SWR/cache-first PWA with lazy-loaded modules—works seamlessly even without an internet connection, with autocomplete & hot suggestions across 12 search inputs.
+- 🖥️ **Wide & Focus Fullscreen Modes**: Maximize input/output workspace on widescreen displays with a slide-out sidebar drawer toggleable anytime from the sticky header or `Esc`.
 - 🌍 **7 Languages + RTL Layout**: Native UI support for English, 简体中文, 日本語, 한국어, Español, Français, and العربية (RTL).
 - 🔧 **Hardware & Deep Dev Power**: Built-in Web Serial debugger (AT / Modbus CRC16 / NMEA GPS), Globalping multi-region Ping/Traceroute/MTR, 329 Linux commands cheatsheet, display/keyboard/audio/gamepad hardware tester, and screenshot pixel ruler.
 - 🎨 **Customizable Workspace**: 9 built-in themes (including glassmorphism), custom tool grouping, and optional end-to-end AES-256-GCM encrypted cross-device settings sync.
@@ -64,6 +65,7 @@ Developers and engineers constantly jump between dozens of ad-heavy websites jus
 - [libsodium Modern Crypto (Argon2id / ChaCha20 / Ed25519)](https://tools.dormouse.top/tool/sodium-crypto) · [Linux 329 Commands Cheatsheet](https://tools.dormouse.top/tool/linux-cmd)
 
 ### 2. 🔄 [Encoding & Config Converters](https://tools.dormouse.top/category/convert)
+- [Subscription Converter (Clash / Mihomo YAML, sing-box 1.12+/1.14+ JSON & Xray JSON)](https://tools.dormouse.top/tool/sub-to-clash)
 - [Unix Timestamp Converter (s/ms/µs/ns + Multi-Timezone)](https://tools.dormouse.top/tool/timestamp)
 - [Config Converter (.env / INI / TOML / YAML / JSON / CSV→SQL)](https://tools.dormouse.top/tool/config-convert)
 - [Zstd Compression (.zst WASM)](https://tools.dormouse.top/tool/zstd-compress) · [Full CRC-8/16/24/32/64 & Base58](https://tools.dormouse.top/tool/crc-base58)
@@ -89,7 +91,7 @@ Developers and engineers constantly jump between dozens of ad-heavy websites jus
 - [Display Dead-Pixel & NKRO Keyboard Tester](https://tools.dormouse.top/tool/hw-tester) · [Audio / Mic / Camera / Gamepad Tester](https://tools.dormouse.top/tool/av-hw-test)
 - [CPU / GPU Browser Benchmark](https://tools.dormouse.top/tool/perf-bench) · [DNS DoH / WHOIS / SSL Checker](https://tools.dormouse.top/tool/dns-lookup)
 
-👉 See the full list of all 138+ tools in [TOOLS.md](./TOOLS.md) or AI-ready [llms.txt](https://tools.dormouse.top/llms.txt).
+👉 See the full list of all 139+ tools in [TOOLS.md](./TOOLS.md) or AI-ready [llms.txt](https://tools.dormouse.top/llms.txt).
 
 ---
 

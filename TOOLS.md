@@ -1,4 +1,4 @@
-# 🧰 老鬼工具箱 · 138+ 全量工具目录
+# 🧰 老鬼工具箱 · 139+ 全量工具目录
 
 > 返回 [主页介绍](./README.md) · [English README](./README_EN.md) · [在线访问 tools.dormouse.top](https://tools.dormouse.top)
 
@@ -73,6 +73,7 @@
 | [地图坐标转换 (WGS84/GCJ02/BD09)](https://tools.dormouse.top/tool/geo-coord) | 本地实现 GPS 原始坐标 (WGS84)、高德/腾讯火星坐标 (GCJ-02) 与百度坐标 (BD-09) 三系互转。 |
 | [Gzip 压缩 / PEM 解析 / vCard](https://tools.dormouse.top/tool/gzip-pem) | 基于浏览器原生 CompressionStream 进行 Gzip 压缩解压，本地解析 PEM 证书信息，及生成 vCard 联系人名片。 |
 | [Zstd 压缩解压 (.zst / WASM)](https://tools.dormouse.top/tool/zstd-compress) | 基于 zstd-wasm 在浏览器本地进行 Zstandard (.zst) 文本与文件压缩解压，并对比 Gzip 压缩率。 |
+| [订阅链接转 Clash / sing-box / Xray](https://tools.dormouse.top/tool/sub-to-clash) | 纯本地解析节点与订阅链接，一键生成 Clash / Mihomo YAML、sing-box 1.12+/1.14+ JSON（含 TUN 与 Tailscale 配置）及 Xray JSON。 |
 
 ## [图像与识别](https://tools.dormouse.top/category/media)
 
