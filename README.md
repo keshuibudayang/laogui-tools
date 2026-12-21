@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tools.dormouse.top">
+  <a href="https://laogui.site">
     <img src="./screenshots/cover.png" alt="老鬼工具箱 - Laogui Tools" width="760" />
   </a>
 </p>
@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <b>简体中文</b> · <a href="./README_EN.md">English</a> · <a href="./TOOLS.md">139+ 全量工具目录</a> · <a href="https://tools.dormouse.top/llms.txt">llms.txt (AI 索引)</a>
+  <b>简体中文</b> · <a href="./README_EN.md">English</a> · <a href="./TOOLS.md">139+ 全量工具目录</a> · <a href="https://laogui.site/llms.txt">llms.txt (AI 索引)</a>
 </p>
 
 <p align="center">
-  <a href="https://tools.dormouse.top"><img src="https://img.shields.io/badge/在线使用-tools.dormouse.top-0ea5e9?style=for-the-badge" alt="在线使用" /></a>
-  <a href="https://tools.dormouse.top/category/code"><img src="https://img.shields.io/badge/工具数量-139%2B-6366f1?style=for-the-badge" alt="139+工具" /></a>
+  <a href="https://laogui.site"><img src="https://img.shields.io/badge/在线使用-laogui.site-0ea5e9?style=for-the-badge" alt="在线使用" /></a>
+  <a href="https://laogui.site/category/code"><img src="https://img.shields.io/badge/工具数量-139%2B-6366f1?style=for-the-badge" alt="139+工具" /></a>
   <img src="https://img.shields.io/badge/隐私安全-100%25%20本地运行-10b981?style=for-the-badge" alt="纯本地运行" />
   <img src="https://img.shields.io/badge/多语言-7%20国语言%20%2B%20RTL-f59e0b?style=for-the-badge" alt="7国语言" />
   <img src="https://img.shields.io/badge/离线支持-PWA-8b5cf6?style=for-the-badge" alt="PWA" />
@@ -36,7 +36,7 @@
 - 🌍 **7 国语言与智能搜索**：原生支持中文、English、日本語、한국어、Español、Français、العربية（含 RTL 排版），全站 12 处搜索框支持自动补全与热门联想；
 - 🎨 **高度可定制工作台**：内置 9 套主题（含柔光玻璃、液态玻璃）、自定义首页场景分组，以及端到端 AES-256-GCM 加密多设备配置同步。
 
-> 👉 **立即体验**：[https://tools.dormouse.top](https://tools.dormouse.top)
+> 👉 **立即体验**：[https://laogui.site](https://laogui.site)
 
 ---
 
@@ -44,51 +44,51 @@
 
 | 首页与场景分组 | 手绘无限画布白板（RoughJS） |
 | :---: | :---: |
-| [![首页预览](./screenshots/home.png)](https://tools.dormouse.top) | [![手绘白板](./screenshots/whiteboard.png)](https://tools.dormouse.top/tool/whiteboard) |
+| [![首页预览](./screenshots/home.png)](https://laogui.site) | [![手绘白板](./screenshots/whiteboard.png)](https://laogui.site/tool/whiteboard) |
 
 | Web Serial 浏览器串口调试助手 | Linux 329 条命令速查大全 |
 | :---: | :---: |
-| [![串口调试助手](./screenshots/serial.png)](https://tools.dormouse.top/tool/serial-debug) | [![Linux命令速查](./screenshots/linux-cmd.png)](https://tools.dormouse.top/tool/linux-cmd) |
+| [![串口调试助手](./screenshots/serial.png)](https://laogui.site/tool/serial-debug) | [![Linux命令速查](./screenshots/linux-cmd.png)](https://laogui.site/tool/linux-cmd) |
 
 ---
 
 ## 🧰 六大分类与核心工具直达
 
-### 1. 💻 [开发调试工具大全](https://tools.dormouse.top/category/code)
-- [JSON 格式化与校验](https://tools.dormouse.top/tool/json-format) / [JSON Diff 对比](https://tools.dormouse.top/tool/json-diff) / [JSONPath 与截断修复](https://tools.dormouse.top/tool/jsonpath-repair)
-- [正则表达式测试（多语言代码 + SVG 铁路图）](https://tools.dormouse.top/tool/regexp)
-- [Web Serial 在线串口调试助手（AT / Modbus CRC16 / GPS）](https://tools.dormouse.top/tool/serial-debug)
-- [SQLite (WASM) 本地数据库查询](https://tools.dormouse.top/tool/sqlite) / [SQL 格式化](https://tools.dormouse.top/tool/sql-format) / [MyBatis 日志还原 SQL](https://tools.dormouse.top/tool/sql-mybatis)
-- [Linux 命令速查大全（329 条含参数详解与示例）](https://tools.dormouse.top/tool/linux-cmd)
-- [Cron 表达式解析](https://tools.dormouse.top/tool/crontab) / [JWT 本地解析与验签](https://tools.dormouse.top/tool/jwt-parse)
+### 1. 💻 [开发调试工具大全](https://laogui.site/category/code)
+- [JSON 格式化与校验](https://laogui.site/tool/json-format) / [JSON Diff 对比](https://laogui.site/tool/json-diff) / [JSONPath 与截断修复](https://laogui.site/tool/jsonpath-repair)
+- [正则表达式测试（多语言代码 + SVG 铁路图）](https://laogui.site/tool/regexp)
+- [Web Serial 在线串口调试助手（AT / Modbus CRC16 / GPS）](https://laogui.site/tool/serial-debug)
+- [SQLite (WASM) 本地数据库查询](https://laogui.site/tool/sqlite) / [SQL 格式化](https://laogui.site/tool/sql-format) / [MyBatis 日志还原 SQL](https://laogui.site/tool/sql-mybatis)
+- [Linux 命令速查大全（329 条含参数详解与示例）](https://laogui.site/tool/linux-cmd)
+- [Cron 表达式解析](https://laogui.site/tool/crontab) / [JWT 本地解析与验签](https://laogui.site/tool/jwt-parse)
 
-### 2. 🔄 [编码与配置转换工具大全](https://tools.dormouse.top/category/convert)
-- [订阅链接转 Clash / sing-box / Xray（本地解析 + TUN / Tailscale 分流配置）](https://tools.dormouse.top/tool/sub-to-clash)
-- [时间戳转换（秒/毫秒/微秒/纳秒 + 时区 + 批量互转）](https://tools.dormouse.top/tool/timestamp)
-- [配置格式互转（.env / INI / TOML / YAML / JSON / CSV→SQL）](https://tools.dormouse.top/tool/config-convert)
-- [URL / Base64 / Unicode / HTML 编解码](https://tools.dormouse.top/tool/en-decode)
-- [颜色转换（HEX / RGB / HSL）](https://tools.dormouse.top/tool/trans-color) / [进制转换](https://tools.dormouse.top/tool/trans-radix)
+### 2. 🔄 [编码与配置转换工具大全](https://laogui.site/category/convert)
+- [订阅链接转 Clash / sing-box / Xray（本地解析 + TUN / Tailscale 分流配置）](https://laogui.site/tool/sub-to-clash)
+- [时间戳转换（秒/毫秒/微秒/纳秒 + 时区 + 批量互转）](https://laogui.site/tool/timestamp)
+- [配置格式互转（.env / INI / TOML / YAML / JSON / CSV→SQL）](https://laogui.site/tool/config-convert)
+- [URL / Base64 / Unicode / HTML 编解码](https://laogui.site/tool/en-decode)
+- [颜色转换（HEX / RGB / HSL）](https://laogui.site/tool/trans-color) / [进制转换](https://laogui.site/tool/trans-radix)
 
-### 3. 🎨 [图像、文档与可视化工具大全](https://tools.dormouse.top/category/media)
-- [手绘白板 / 无限画布（RoughJS + 锚点连线 + PNG/SVG 导出）](https://tools.dormouse.top/tool/whiteboard)
-- [在线思维导图（XMind 快捷键 + Markdown 双向大纲）](https://tools.dormouse.top/tool/naotu)
-- [本地 PDF 工具箱（合并 / 拆分 / 转图片 / 扫描件效果）](https://tools.dormouse.top/tool/pdf-tools) / [本地 PDF 深度压缩 / 解密 / Office 转 PDF / 中文水印](https://tools.dormouse.top/tool/doc-convert)
-- [二维码生成与本地解码](https://tools.dormouse.top/tool/qr-code) / [图片转 Base64](https://tools.dormouse.top/tool/image-base64)
+### 3. 🎨 [图像、文档与可视化工具大全](https://laogui.site/category/media)
+- [手绘白板 / 无限画布（RoughJS + 锚点连线 + PNG/SVG 导出）](https://laogui.site/tool/whiteboard)
+- [在线思维导图（XMind 快捷键 + Markdown 双向大纲）](https://laogui.site/tool/naotu)
+- [本地 PDF 工具箱（合并 / 拆分 / 转图片 / 扫描件效果）](https://laogui.site/tool/pdf-tools) / [本地 PDF 深度压缩 / 解密 / Office 转 PDF / 中文水印](https://laogui.site/tool/doc-convert)
+- [二维码生成与本地解码](https://laogui.site/tool/qr-code) / [图片转 Base64](https://laogui.site/tool/image-base64)
 
-### 4. ⚡ [效率办公工具大全](https://tools.dormouse.top/category/eff)
-- [文档本地转 Markdown（.docx / .xlsx / .pdf / .html）](https://tools.dormouse.top/tool/doc2md)
-- [Markdown 实时预览与 HTML 转 MD](https://tools.dormouse.top/tool/html2markdown) / [文本对比（LCS）](https://tools.dormouse.top/tool/text-diff) / [Excel 转 JSON](https://tools.dormouse.top/tool/excel2json)
+### 4. ⚡ [效率办公工具大全](https://laogui.site/category/eff)
+- [文档本地转 Markdown（.docx / .xlsx / .pdf / .html）](https://laogui.site/tool/doc2md)
+- [Markdown 实时预览与 HTML 转 MD](https://laogui.site/tool/html2markdown) / [文本对比（LCS）](https://laogui.site/tool/text-diff) / [Excel 转 JSON](https://laogui.site/tool/excel2json)
 
-### 5. 🧮 [计算与生成工具大全](https://tools.dormouse.top/category/calc)
-- [随机强密码生成与强度检测](https://tools.dormouse.top/tool/password) / [UUID v4/v7 & ULID 生成](https://tools.dormouse.top/tool/uuid)
-- [MD5 / SHA / HMAC 哈希校验](https://tools.dormouse.top/tool/hash) / [全规格 CRC-8/16/24/32/64](https://tools.dormouse.top/tool/crc-base58)
-- [数理统计与图表](https://tools.dormouse.top/tool/stats-calc) / [财务复利 / 个税 / 房贷计算](https://tools.dormouse.top/tool/finance-calc)
+### 5. 🧮 [计算与生成工具大全](https://laogui.site/category/calc)
+- [随机强密码生成与强度检测](https://laogui.site/tool/password) / [UUID v4/v7 & ULID 生成](https://laogui.site/tool/uuid)
+- [MD5 / SHA / HMAC 哈希校验](https://laogui.site/tool/hash) / [全规格 CRC-8/16/24/32/64](https://laogui.site/tool/crc-base58)
+- [数理统计与图表](https://laogui.site/tool/stats-calc) / [财务复利 / 个税 / 房贷计算](https://laogui.site/tool/finance-calc)
 
-### 6. 🔧 [网络拨测、硬件检测与其他实用工具](https://tools.dormouse.top/category/more)
-- [全球多节点 Ping / Traceroute / MTR / 端口拨测（Globalping）](https://tools.dormouse.top/tool/net-probe)
-- [截图级网页像素栅格标尺 & 断点监测](https://tools.dormouse.top/tool/grid-ruler)
-- [音视频与外设检测（麦克风 / 左右声道 / 摄像头 / 手柄）](https://tools.dormouse.top/tool/av-hw-test) / [屏幕坏点与全键无冲键盘检测](https://tools.dormouse.top/tool/hw-tester)
-- [CPU / GPU 浏览器性能压测](https://tools.dormouse.top/tool/perf-bench) / [IPv4 & CIDR 子网计算](https://tools.dormouse.top/tool/cidr)
+### 6. 🔧 [网络拨测、硬件检测与其他实用工具](https://laogui.site/category/more)
+- [全球多节点 Ping / Traceroute / MTR / 端口拨测（Globalping）](https://laogui.site/tool/net-probe)
+- [截图级网页像素栅格标尺 & 断点监测](https://laogui.site/tool/grid-ruler)
+- [音视频与外设检测（麦克风 / 左右声道 / 摄像头 / 手柄）](https://laogui.site/tool/av-hw-test) / [屏幕坏点与全键无冲键盘检测](https://laogui.site/tool/hw-tester)
+- [CPU / GPU 浏览器性能压测](https://laogui.site/tool/perf-bench) / [IPv4 & CIDR 子网计算](https://laogui.site/tool/cidr)
 
 > 🗺️ 查看全部 **139+ 工具完整清单与直达链接**：[TOOLS.md](./TOOLS.md)
 
@@ -96,7 +96,7 @@
 
 ## 💬 反馈与新工具许愿
 
-- 直接在 [https://tools.dormouse.top](https://tools.dormouse.top) 点击右下角悬浮球 → **意见反馈 / 留言**；
+- 直接在 [https://laogui.site](https://laogui.site) 点击右下角悬浮球 → **意见反馈 / 留言**；
 - 或在本仓库提交 Issue，说明你希望新增的实用工具或改进建议。
 
 如果觉得好用，欢迎点一个 ⭐ **Star** 支持！
