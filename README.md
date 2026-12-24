@@ -50,6 +50,10 @@
 | :---: | :---: |
 | [![串口调试助手](./screenshots/serial.png)](https://www.laogui.site/tool/serial-debug) | [![Linux命令速查](./screenshots/linux-cmd.png)](https://www.laogui.site/tool/linux-cmd) |
 
+| 浏览器本地 AI 智能抠图（框选 + 魔棒 + 画笔） | 双引擎本地视频处理工作台（GPU + FFmpeg） |
+| :---: | :---: |
+| [![本地AI智能抠图](./screenshots/image-cutout.png)](https://www.laogui.site/tool/image-cutout) | [![视频处理工作台](./screenshots/video-tools.png)](https://www.laogui.site/tool/video-tools) |
+
 ---
 
 ## 🧰 六大分类与核心工具直达
@@ -70,6 +74,8 @@
 - [颜色转换（HEX / RGB / HSL）](https://www.laogui.site/tool/trans-color) / [进制转换](https://www.laogui.site/tool/trans-radix)
 
 ### 3. 🎨 [图像、文档与可视化工具大全](https://www.laogui.site/category/media)
+- [智能抠图（浏览器本地 AI 一键抠图 / 框选保留精准抠单主体 / 魔棒叠加 / 擦除恢复画笔 / 去白边换底）](https://www.laogui.site/tool/image-cutout)
+- [视频处理工作台（WebCodecs GPU + FFmpeg.wasm 双引擎剪辑 / 压缩 / 水印实时预览 / 字幕烧录 / 高清 GIF）](https://www.laogui.site/tool/video-tools)
 - [手绘白板 / 无限画布（RoughJS + 锚点连线 + PNG/SVG 导出）](https://www.laogui.site/tool/whiteboard)
 - [在线思维导图（XMind 快捷键 + Markdown 双向大纲）](https://www.laogui.site/tool/naotu)
 - [本地 PDF 工具箱（合并 / 拆分 / 转图片 / 扫描件效果）](https://www.laogui.site/tool/pdf-tools) / [本地 PDF 深度压缩 / 解密 / Office 转 PDF / 中文水印](https://www.laogui.site/tool/doc-convert)
@@ -80,6 +86,7 @@
 - [Markdown 实时预览与 HTML 转 MD](https://www.laogui.site/tool/html2markdown) / [文本对比（LCS）](https://www.laogui.site/tool/text-diff) / [Excel 转 JSON](https://www.laogui.site/tool/excel2json)
 
 ### 5. 🧮 [计算与生成工具大全](https://www.laogui.site/category/calc)
+- [小学 1~6 年级口算试卷生成 & A4 打印 / 迷宫 / 格子纸 / 301 跳转](https://www.laogui.site/tool/creative-gen)
 - [Mock 数据生成（自定义 Schema / 业务预设 / Seed 复现 / JSON·CSV·SQL·Markdown 导出）](https://www.laogui.site/tool/mock-data)
 - [随机强密码生成与强度检测](https://www.laogui.site/tool/password) / [UUID v4/v7 & ULID 生成](https://www.laogui.site/tool/uuid)
 - [MD5 / SHA / HMAC 哈希校验](https://www.laogui.site/tool/hash) / [全规格 CRC-8/16/24/32/64](https://www.laogui.site/tool/crc-base58)

@@ -72,6 +72,8 @@ Developers and engineers constantly jump between dozens of ad-heavy websites jus
 - [URL / Base64 / Unicode / Hex Encoder](https://tools.dormouse.top/tool/en-decode) · [Color Converter (HEX/RGB/HSL)](https://tools.dormouse.top/tool/trans-color)
 
 ### 3. 🎨 [Image, PDF & Visual Tools](https://tools.dormouse.top/category/media)
+- [Smart Background Removal (Browser-Local AI Cutout, Box-Targeted Subject Cutout, Cumulative Magic Wand, Erase/Restore Brushes, Edge Shrink & Auto-Trim)](https://tools.dormouse.top/tool/image-cutout)
+- [Video Studio Workbench (WebCodecs GPU + FFmpeg.wasm Trim, Compress, Live Watermark Preview, Subtitles & Palette GIF)](https://tools.dormouse.top/tool/video-tools)
 - [Infinite Hand-Drawn Whiteboard (RoughJS)](https://tools.dormouse.top/tool/whiteboard) · [Mind Map (XMind Shortcuts + Markdown)](https://tools.dormouse.top/tool/naotu)
 - [Local PDF Toolbox (Merge / Split / Scan Effect)](https://tools.dormouse.top/tool/pdf-tools) · [Local PDF Compress / Unlock / Office-to-PDF / Watermark](https://tools.dormouse.top/tool/doc-convert)
 - [QR Code Generator & Local Decoder](https://tools.dormouse.top/tool/qr-code) · [Image Compress / Resize / Cutout / EXIF](https://tools.dormouse.top/tool/image-studio)
@@ -82,6 +84,7 @@ Developers and engineers constantly jump between dozens of ad-heavy websites jus
 - [ZIP Viewer / Extractor / Packer](https://tools.dormouse.top/tool/zip-tools) · [Code Screenshot Beautifier](https://tools.dormouse.top/tool/code-snapshot)
 
 ### 5. 🧮 [Generators & Calculators](https://tools.dormouse.top/category/calc)
+- [Grade 1–6 Math Worksheet Generator & Printable A4 / Maze / Grid Paper / 301 Redirects](https://tools.dormouse.top/tool/creative-gen)
 - [Mock Data Generator (Custom Schema, Presets, Seeded PRNG & JSON/CSV/SQL/Markdown Export)](https://tools.dormouse.top/tool/mock-data)
 - [Strong Password Generator](https://tools.dormouse.top/tool/password) · [UUID v4/v7 & ULID](https://tools.dormouse.top/tool/uuid) · [MD5 / SHA / HMAC](https://tools.dormouse.top/tool/hash)
 - [Statistics & Charts](https://tools.dormouse.top/tool/stats-calc) · [Finance / Compound Interest / Loan Calculator](https://tools.dormouse.top/tool/finance-calc)
